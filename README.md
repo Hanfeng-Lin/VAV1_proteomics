@@ -43,7 +43,7 @@ jupyter notebook DataAnalysis_Jurkat.ipynb
 
 
 
-Ensure that the file `Supplementary Data 3 - VAV1 global proteomics.pg_matrix.tsv` is placed in the appropriate directory as expected by the notebook.
+Ensure that the file `Supplementary Data 3 - VAV1 global proteomics.pg_matrix.tsv` and `Supplementary Data 3 - VAV1 global proteomics.pr_matrix.tsv` is placed in the appropriate directory as expected by the notebook.
 
 ## License
 
