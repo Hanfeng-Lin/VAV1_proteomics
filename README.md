@@ -1,7 +1,7 @@
 # VAV1\_proteomics
 
 This repository contains the code and environment setup used in the study:
-**Beyond the G-Loop: VAV1 Degradation Unveils an RT-Loop Degron for CRBN Molecular Glues**
+**Leveraging High-Throughput Proteomics and AI-Based Protein Folding to Accelerate VAV1 Molecular Glue Discovery**
 
 ## Overview
 
